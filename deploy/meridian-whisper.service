@@ -1,0 +1,12 @@
+[Unit]
+Description=Meridian local speech server
+
+[Service]
+WorkingDirectory=%h/meridian
+ExecStart=%h/meridian/runtime/whisper.cpp-1.8.2/build/bin/whisper-server -m %h/meridian/runtime/models/ggml-small.bin --host 127.0.0.1 --port 8081 -l zh -t 2
+UMask=0077
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

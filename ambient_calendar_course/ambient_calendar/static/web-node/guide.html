@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f3ee">
+<meta name="referrer" content="no-referrer">
+<title>Meridian · 手机使用手册</title>
+<style>
+  :root{color-scheme:light;--ink:#242725;--green:#17483d;--line:#d4d7cf;--dim:#535c55;--paper:#f4f3ee}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+  main{max-width:64rem;margin:auto;padding:max(1.2rem,env(safe-area-inset-top)) max(1.3rem,env(safe-area-inset-right)) max(2rem,env(safe-area-inset-bottom)) max(1.3rem,env(safe-area-inset-left))}
+  header,.brand,.hero,summary,footer{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+  header{border-bottom:1px solid var(--line);padding-bottom:1rem;flex-wrap:wrap}
+  .brand{font-weight:650;font-size:1.16rem;letter-spacing:-.035em}
+  .brand svg{width:2rem}
+  a{color:var(--green);font-weight:600;text-underline-offset:.22em;display:inline-block;padding:.6rem 0}
+  a:focus-visible,summary:focus-visible{outline:3px solid #b96a39;outline-offset:3px}
+  .hero{padding:1.65rem 0 1.15rem;gap:1rem}
+  h1{font-size:clamp(1.9rem,7vw,2.8rem);line-height:1.2;letter-spacing:-.035em;margin:0}
+  .hero svg{width:clamp(3rem,15vw,4.6rem);flex:none}
+  .hero p{font-size:.92rem;color:var(--dim);margin:.6rem 0 0}
+  ol{list-style:none;counter-reset:steps;margin:.3rem 0 1.45rem;padding:0}
+  li{position:relative;padding-left:2.15rem;counter-increment:steps;margin:.9rem 0;overflow-wrap:anywhere}
+  li::before{content:counter(steps,decimal-leading-zero);position:absolute;left:0;top:.25rem;font-size:.79rem;font-weight:650;font-variant-numeric:tabular-nums;color:var(--green)}
+  strong{font-weight:650}
+  blockquote{margin:0;padding:1.28rem 1.38rem 1.18rem;background:var(--green);color:#faf4e7;border-radius:1.12rem}
+  blockquote p{font-weight:600;font-size:clamp(1.38rem,5.6vw,1.85rem);line-height:1.38;margin:0}
+  blockquote small{display:block;margin-top:.8rem;color:#dce8db;font-size:.89rem}
+  .keep{font-size:.94rem;margin:1rem .05rem 1.45rem;color:var(--dim)}
+  details{border-top:1px solid var(--line);padding:0 .05rem}
+  summary{font-size:1.06rem;min-height:3.55rem;list-style:none;font-weight:600;cursor:pointer;padding:.9rem 0;line-height:1.45}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--green);font-weight:400}
+  details[open] summary::after{content:"−"}
+  details p{margin:0 0 1rem;overflow-wrap:anywhere}
+  details p:last-child{margin-bottom:1.45rem}
+  .warning{border-left:3px solid #bd5839;padding-left:.8rem}
+  footer{border-top:1px solid var(--line);padding-top:1rem;flex-wrap:wrap}
+  footer small{color:var(--dim)}
+  @media(min-width:46rem){main{padding-top:2.4rem}.grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);padding:2rem 0 1.5rem}.hero{padding-top:0}details:first-child{border-top:0}summary{min-height:4.1rem}}
+  @media print{main{padding:0}.grid{display:block}details>*,details::details-content{display:block;content-visibility:visible}details,blockquote,li{break-inside:avoid}summary::after{display:none}blockquote,blockquote small{color:var(--ink)}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 160 160" aria-hidden="true">
+        <rect width="160" height="160" rx="28" fill="#17483d"/>
+        <circle cx="80" cy="41" r="12" fill="#d15338"/>
+        <path fill="#f3e6cc" d="M20 124a60 63 0 0 1 120 0Z"/>
+        <path fill="#17483d" d="M55.5 66.4 59.8 64.6 120.4 124 93.9 124Z"/>
+      </svg>
+      Meridian
+    </div>
+    <a href="/web-node/">打开网页 ↗</a>
+  </header>
+  <div class="grid">
+    <section aria-labelledby="title">
+      <div class="hero">
+        <div><h1 id="title">手机使用手册</h1><p>先试一次查询，不会改动日程。</p></div>
+        <svg viewBox="0 0 148 182" aria-hidden="true">
+          <ellipse cx="74" cy="173" rx="48" ry="5" fill="#242725" opacity=".08"/>
+          <g transform="rotate(-5 74 160)" fill="#242725">
+            <path d="M16 138V14l10-10h74l32 32v102Z"/>
+            <path d="M16 137h28v26H16zM104 137h28v26h-28z"/>
+            <path fill="#d15338" d="M100 4v32h32Z"/><path fill="#17483d" d="M100 38h29v3h-29Z"/>
+            <g fill="#f4f3ee"><rect x="45" y="64" width="10" height="19" rx="2"/><rect x="83" y="64" width="10" height="19" rx="2"/></g>
+          </g>
+        </svg>
+      </div>
+      <ol>
+        <li>手机连接与 Jetson 相同的 <strong>Tailscale</strong> 网络。在 Safari 或 Chrome 打开上方网页，横竖屏都能用。</li>
+        <li>首次使用，点右上角<strong>「节点」</strong>，填入网页专用访问口令，点<strong>「保存并检查连接」</strong>。处理节点沿用默认值。</li>
+        <li>想自己控制录音，先选顶部「手动」。点<strong>「开始使用」</strong>，按需允许相机和麦克风。一个人入镜，等小人展开、显示「准备好了」，手动模式先点「录音」，常开模式可以直接说。</li>
+      </ol>
+      <blockquote><p>你好，<br>明天有什么安排？</p><small>手动模式点「发送」。常开模式说完停约 2.5 秒即可。</small></blockquote>
+      <p class="keep"><strong>唤醒一次，接着说就行。</strong> 连续 8 秒没看到人，小人会收拢。已经开始的录音、处理和汇报会继续。重新入镜即可唤醒。切后台或锁屏后，返回网页要再点「开始使用」。用完请点「停止会话」。</p>
+    </section>
+    <section aria-label="常用操作">
+      <details>
+        <summary>手动录音，也可以取消</summary>
+        <p>顶部选「手动」，手机会记住选择。点「录音」再说话，不必说启动词。录音中停顿不会提交，点「发送」才转写并处理。点「取消」直接丢弃。</p>
+        <p>录满 30 秒会停止并等你选择。录音只在本页暂存，切到后台、锁屏、检测到多人或停止会话会丢弃未发送的录音。发送后麦克风关闭，下次点「录音」再开。想连续对话就切回「常开」。</p>
+      </details>
+      <details>
+        <summary>全屏和隐藏 Safari 工具栏</summary>
+        <p>点「节点」旁的四角图标，隐藏 Meridian 页眉。支持网页全屏的浏览器还会切换到系统全屏。再点一次即可退出。</p>
+        <p>在 iPhone 上，请先打开 <a href="/web-node/">Meridian 主页面</a>，再用 Safari 的「共享」→「添加到主屏幕」。如果有「作为网页 App 打开」，将它打开。点「添加」后，从主屏幕上的 Meridian 图标进入，就能去掉 Safari 地址栏。首次可能需要重新填口令和授权。</p>
+        <p>只想临时收起地址栏，可以在 Safari 的页面菜单中选「更多」→「隐藏工具栏」。<a href="https://support.apple.com/zh-cn/guide/iphone/iphea86e5236/ios">Apple 使用说明</a></p>
+      </details>
+      <details>
+        <summary>怎样用语音记到 Mac？</summary>
+        <p>常开模式下，在「准备好了」或正在汇报时，点「说日程」，看到「我在听」再说。无需启动语句。单段最长 30 秒，停顿 2.5 秒自动提交。点「我说完了」可以提前发送。例如「明天下午两点半到三点，安排一次小组讨论」。这会写入真实日程。</p>
+        <p>单说「你好」或「您好」只会唤醒，也可以连着说指令。原来的「你好，Meridian」也能用。没认出启动语句时，页面会显示「核对原话」。45 秒内点它，检查文字和时间，再点「发送」。未确认的原话不会自动写入日程。</p>
+        <p>明确说出哪天、几点开始和几点结束，单次活动通常能更快处理。也可以说「明天上午十点开组会，持续一小时」。</p>
+        <p>「听到了」表示已收音。「收到」后会显示转写。等得稍久时，页面会根据原话显示日期，或查一下当天有几项安排。这些都还没确认写入。</p>
+        <p>「已记入 Meridian」表示日程服务已确认新增。若仍在等待其余结果，不要重复发送。「停止等待」只关闭当前等待，不会撤销已经提交的操作。</p>
+        <p>Mac 上打开连接到同一开发板的 Meridian，在「对话动态」核对提交的指令，在日程列表查看对应日期。只读快查和没提交的转写不会出现在对话动态中。</p>
+        <p>要在苹果「日历」看到活动，请让 Mac 端 Meridian 保持运行，在设置的「苹果日历」中开启「同步到『Meridian』」，允许日历访问。活动需要明确的起止时间。截止任务和时间待确认的事项保留在 Meridian 内。手机无法确认苹果日历最终是否写入。</p>
+      </details>
+      <details>
+        <summary>继续提问，或改用触控</summary>
+        <p>说「你好，明天怎么样」可直接查明天。也可以问「我明早是不是排得很满」或「下周一我有空吗」。每次问一天，页面会列出那一天的实际安排。</p>
+        <p>如果没有听清哪一天，点「核对原话」修改文字并发送，或直接选日期。改字后仍以录音时的日期为准。</p>
+        <p>常开模式下，汇报后直接说「那明天呢」或说出新的安排。看到音量条就可以继续，使用本机语音时等它说完。想结束本轮可以说「结束对话」或点「结束」。如果你改过启动语句，以屏幕提示为准。</p>
+        <p>也可以点「开始汇报」，选「今天」「明天」或「其他日期」。想输入文字，点「键入」，写完点「发送」。</p>
+        <p>不想开相机，可以在「节点」里取消「观察人脸」，保留「使用麦克风」。要完全不用相机和麦克风，取消两项后保存，或在等待入镜时点「仅触控使用」。</p>
+      </details>
+      <details>
+        <summary>新增、改期和取消</summary>
+        <p class="warning"><strong>以下指令会改动真实日程。</strong> 只想演示查询时，用左侧或上方的示例。要试写入，请使用容易辨认的临时标题。</p>
+        <p>点「键入」，每次只发一条，等结果返回再继续。用语音时，在「准备好了」界面先说启动语句。</p>
+        <p>① 明天下午三点到三点半，安排一次蓝杯测试会。<br>② 把明天下午三点的蓝杯测试会改到四点，时长不变。<br>③ 取消明天下午四点的蓝杯测试会。</p>
+        <p>每次都查一下明天的日程，核对标题和时间。若显示「正在理解」或请求超时，先核对日程再决定是否重试。关掉页面不会撤回已提交的更改。</p>
+      </details>
+      <details>
+        <summary>为什么没听到声音？</summary>
+        <p>首次登录默认「屏幕 + 模拟扬声器与机械臂」。卡片会自动翻页，模拟播报不会出声。底座跟随由「节点」里的独立开关控制。</p>
+        <p>要让外接音箱自动读日程，选「节点」→「播报方式」→「屏幕 + Orin 扬声器」，保存后重新开始。说「你好，明天有什么安排？」。单独问好不会读日历。播完一项自动翻页，看到音量条就能接着问。点「停止播报」可打断。</p>
+        <p>Orin 只用英语播报，手机保留原文。英文标题直接朗读，常见中文标题如「小组讨论」读作 “Group discussion”。其他中文标题只报时间和日程类型。音箱被占用、断开或静音时仍可看卡片。请只在适合公开日程的场合外放。此选项不会启动机械臂。</p>
+        <p>想听手机朗读，点「节点」→「播报方式」→「屏幕 + 本机中文语音」，保存后重新开始。在有内容的日程卡上点「播报」。手机需要可用的本地中文语音。</p>
+        <p>只想自己翻页，选「屏幕」。已有设备会沿用上次保存的偏好。</p>
+      </details>
+      <details>
+        <summary>在 Mac 上看手机取景</summary>
+        <p>在 Mac 终端设置 <code>MERIDIAN_WEB_URL</code> 为你的节点 HTTPS 地址，再运行 <code>./scripts/Meridian-Viewfinder.command</code>。手机开启「观察人脸」，点「开始使用」。核对底部<strong>「Mac 取景 · 1234」</strong>的四位数字与 Mac 一致，再点按钮。没有 Mac 等待接收时不会显示按钮。</p>
+        <p>Mac 会显示低清镜像画面，方便调整站位。网页节点只在内存里保留最新一帧，不录制，也不把画面发给模型。分享期间，即使无人或多人入镜，画面仍会传到这台 Mac。</p>
+        <p>点「停止取景」可以继续用日程。切后台、锁屏、停止会话或接收端变化都会停止分享。回来后需重新点「开始使用」并再次确认取景。</p>
+      </details>
+      <details>
+        <summary>录制底座跟随和自动播报</summary>
+        <p>打开「节点」，勾选「观察人脸」和「底座跟随」，保存后点「开始使用」。浏览器会记住选择。要语音播报时再开启麦克风，选择「屏幕 + Orin 扬声器」。</p>
+        <p>手机本地检测人脸。看到「等待 Mac 连接 DeepSeek」时，可在 Mac 的「我的设备」选择 DeepSeek Flash，手机保持前台即可。DeepSeek 决定转向或保持，Orin 按画面位置换算方向。「底座未接手」表示已得到可用方向，现场接收程序尚未接到它。网页和 Mac 取景都不会使能机械臂。</p>
+        <p>从正中入镜，问「你好，明天有什么安排？」。脸的中心越过左侧或右侧虚线才会侧转，画面中间 40% 算正对。Mac 跟随脚本每步最多转 15°，左右各限 45°。回到中央后底座分步回中。普通跟随时夹爪须空载且失能，开度不限。上方看 J1 实际反馈，下方看方向意图。丢脸后不再发新动作，已发出的一步可能走完，播报照常继续。</p>
+      </details>
+      <details>
+        <summary>离开再回来，怎么检查动作？</summary>
+        <p>在模拟模式下，入镜后问明天的安排，再离开镜头 8 秒。小人会收拢，正在播报的卡片继续翻页。汇报时从另一侧稳定入镜，模拟机械臂会重新朝向你。短暂漏检不会反复问候。相机关闭时不按人脸休眠。</p>
+        <p>做完再打开「节点」→「最近的模拟指令」。打开设置会暂停会话。<strong>attend</strong> 表示朝向，<strong>follow</strong> 表示微调，<strong>hold</strong> 表示停住，<strong>say</strong> 表示准备播报，<strong>rest</strong> 表示归位。</p>
+        <p>手机在本地检测人脸，不能验证身份。只有主动开启「Mac 取景」才会分享画面。语音片段会送去转写。多人入镜会清除当前日程展示并暂停本轮对话。</p>
+      </details>
+      <details>
+        <summary>连不上、没反应或中断</summary>
+        <p><strong>打不开网页</strong>　确认手机的 Tailscale 已连接，Jetson 在线，使用本页的 HTTPS 入口。已有网页开着时，先刷新一次。</p>
+        <p><strong>提示口令错误</strong>　重新填写网页专用口令。关闭标签页后可能需要重填。设备登录密码和网页口令是分开的。</p>
+        <p><strong>一直等不到人脸</strong>　检查相机权限、光线和前置镜头，或关掉「观察人脸」。如果看不到音量条的变化，检查麦克风权限。</p>
+        <p><strong>节点旁出现橙点</strong>　可能在重试心跳，或模拟输出暂时不可用。先等几秒，避免重复发送。若显示「已暂停」或采集已停止，恢复连接后点「开始使用」。切到后台或锁屏也会暂停。</p>
+        <p><strong>反馈问题</strong>　记下发生时间、屏幕显示的步骤和手机横竖屏，再点「节点」→「连接详情」→「复制诊断」。发给维护者前请检查内容，遮住个人信息，不要附上口令或日程。</p>
+      </details>
+    </section>
+  </div>
+  <footer><small>Meridian · 手机网页节点</small><a href="/web-node/">打开 Meridian ↗</a></footer>
+</main>
+</body>
+</html>

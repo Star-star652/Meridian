@@ -1,0 +1,27 @@
+{
+  "id": "ambient-calendar",
+  "name": "Meridian",
+  "version": "0.1.0",
+  "description": "Local calendar actions with transcript provenance and idempotent requests",
+  "categories": ["scheduling"],
+  "contracts": {
+    "tools": ["list_items", "create_item", "create_weekly_series", "update_item", "cancel_item", "set_reminder"]
+  },
+  "toolMetadata": {
+    "list_items": { "optional": true },
+    "create_item": { "optional": true },
+    "create_weekly_series": { "optional": true },
+    "update_item": { "optional": true },
+    "cancel_item": { "optional": true },
+    "set_reminder": { "optional": true }
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "backendUrl": { "type": "string", "default": "http://127.0.0.1:8000" },
+      "appTokenEnv": { "type": "string", "default": "APP_TOKEN", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$" },
+      "timeoutMs": { "type": "integer", "minimum": 1000, "maximum": 60000, "default": 15000 }
+    }
+  }
+}

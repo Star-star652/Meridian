@@ -1,0 +1,15 @@
+[Unit]
+Description=Meridian dedicated OpenClaw gateway
+After=network-online.target meridian-calendar.service
+
+[Service]
+WorkingDirectory=%h/meridian/ambient_calendar_course
+EnvironmentFile=%h/meridian/ambient_calendar_course/.env
+Environment=PATH=%h/meridian/.conda-env/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/meridian/runtime/course-gateway/node_modules/.bin/openclaw --profile ambient-course gateway run
+UMask=0077
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian · 联动模拟</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e7e8e3;color:#242725;font:15px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1150px;padding:32px 5vw;margin:auto;min-height:100svh;display:grid;grid-template-columns:minmax(320px,390px) minmax(330px,1fr);align-items:center;gap:clamp(38px,6vw,96px)}
+iframe{border:7px solid #242725;border-radius:36px;box-shadow:0 22px 48px #232e241c;width:100%;height:clamp(645px,86svh,830px);background:#f4f3ee}
+header,.row,nav,.status,.brand{display:flex;align-items:center;gap:10px}
+header,.row{justify-content:space-between}
+.brand{font-size:19px;letter-spacing:-.7px;font-weight:600}
+img{border-radius:8px}.status{color:#43534b;font-size:13px}
+.status:before{content:"";width:7px;height:7px;border-radius:50%;background:#b95d34}
+h1{font-size:clamp(34px,4vw,50px);margin:38px 0 8px;letter-spacing:-.07em;font-weight:600}
+p{color:#565f59;font-size:14px;margin:0 0 23px;line-height:1.6}
+nav{flex-wrap:wrap;gap:8px;margin-bottom:12px}
+button{font:inherit;cursor:pointer;border:1px solid #cacec6;background:#f7f7f3;color:inherit;padding:10px 15px;min-height:43px;border-radius:10px;font-size:14px}
+button:disabled{opacity:.4;cursor:default}
+button:not(:disabled):hover{border-color:#34534b}
+button.primary{background:#1b4439;color:#fff;border-color:#1b4439;padding:12px 20px}
+section{border-top:1px solid #c8cdc3;padding:18px 0 20px}
+section:first-of-type{margin-top:25px}
+h2{margin:0;font-size:16px;font-weight:600}.row span{font-size:13px;color:#616b64}
+output{display:block;margin:10px 0 0;line-height:1.55;overflow-wrap:anywhere;font-size:18px}
+pre{color:#434a45;font:12px/1.6 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:9px 0 0}
+summary{font-size:13px;cursor:pointer;color:#47534b;padding:8px 0}
+small{color:#636b67;font-size:12px}
+@media(max-width:810px){main{display:flex;flex-direction:column;gap:26px;padding:22px}aside,iframe{width:min(100%,410px)}iframe{height:630px}h1{margin-top:20px}}
+</style>
+</head>
+<body>
+<main>
+ <iframe src="/simulation/phone" title="Meridian 手机界面" allow="camera 'none'; microphone 'none'"></iframe>
+ <aside>
+  <header><div class="brand"><img src="/static/web-node/brand.png" width="32" height="32" alt="">Meridian</div><div class="status">模拟 · 无硬件</div></header>
+  <h1>联动预览</h1>
+  <p>使用示例人脸位置、口令和日程。只生成指令，不发声，不驱动设备。</p>
+  <nav>
+   <button class="primary" data-act="run">运行一轮</button>
+   <button data-act="center">靠近</button><button data-act="left">向左</button><button data-act="right">向右</button>
+   <button data-act="many">多人</button><button data-act="away">离开</button>
+  </nav>
+  <nav>
+   <button data-act="speak">说出口令</button><button data-act="tomorrow">口令 + 问明天</button><button data-act="finish">结束汇报</button>
+  </nav>
+  <section>
+   <div class="row"><h2>机械臂</h2><span id="motion">等待目标</span></div>
+   <pre id="arm">—</pre>
+  </section>
+  <section>
+   <div class="row"><h2>扬声器</h2><span id="sound">等待口令</span></div>
+   <output id="speech">—</output><pre id="speaker"></pre>
+  </section>
+  <details><summary>最近的接口调用</summary><pre id="log"></pre></details>
+  <small id="source">动作方案由 model-host 预先生成</small>
+ </aside>
+</main>
+<script>
+const frame=document.querySelector('iframe'),$=id=>document.getElementById(id);
+const actions={attend:'关注',follow:'跟随',nod:'点头',tilt:'轻倾',rest:'归位',hold:'停止跟随',say:'模拟播报',stop:'已停止'};
+const labels={preset:'动作方案由 model-host 预先生成',warming:'正在获取新方案 · 当前使用预设',model-host:'本次动作方案来自 model-host',fallback:'模型暂不可用 · 当前使用预设'};
+const buttons=[...document.querySelectorAll('button')];
+for(const button of buttons)button.onclick=()=>frame.contentWindow.simulate?.(button.dataset.act);
+setInterval(()=>{
+ const doc=frame.contentDocument,phase=doc?.getElementById('screen')?.dataset.phase;
+ const active=phase&&doc.getElementById('connectionDot').dataset.connected==='true';
+ for(const b of buttons){
+  const a=b.dataset.act;
+  b.disabled=!active||(a==='run'&&!['prepare','suspended','standby','wake','attention','uncertain','complete'].includes(phase))
+    ||(['speak','tomorrow'].includes(a)&&phase!=='wake')||(a==='finish'&&phase!=='briefing');
+ }
+},100);
+const recent=[];
+window.addEventListener('message',event=>{
+ if(event.origin!==location.origin||event.source!==frame.contentWindow||event.data?.mode!=='simulation')return;
+ $('source').textContent=labels[event.data.source];
+ if(!event.data.stage){
+   recent.length=0;$('log').textContent='';$('motion').textContent='等待目标';$('sound').textContent='等待口令';
+   $('speech').textContent=$('arm').textContent='—';$('speaker').textContent='';
+ }
+ for(const cmd of event.data.commands){
+   const label=actions[cmd.action],n=String(cmd.number).padStart(2,'0');
+   const summary=cmd.calls.map(c=>c.method?c.method+'('+c.args.join(', ')+')'+(c.after_ms?'  +'+c.after_ms+' ms':''):c.argv?'speaker-demo [文字]':'cancel(current_utterance)').join('\n');
+   if(cmd.device==='arm'){
+     $('motion').textContent=label;$('arm').textContent=summary;
+   }else{
+     $('sound').textContent=label;
+     $('speech').textContent=cmd.calls[0].argv?.[1]??'—';
+     $('speaker').textContent=cmd.action==='say'?JSON.stringify(cmd.calls[0].argv):summary;
+   }
+   // Only this separate, synthetic calendar may show complete argv after the run.
+   const call=cmd.action==='say'?JSON.stringify(cmd.calls[0].argv):summary;
+   recent.unshift(n+'   '+label+'\n'+call);recent.length=Math.min(recent.length,12);
+   $('log').textContent=recent.join('\n\n');
+ }
+ if(['lost','multiple','close','expired'].includes(event.data.stage)){
+   recent.splice(0,recent.length,...recent.filter(line=>!line.includes('speaker-demo')));
+   $('log').textContent=recent.join('\n\n');
+ }
+});
+</script>
+</body>
+</html>

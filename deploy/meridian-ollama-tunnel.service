@@ -1,0 +1,13 @@
+[Unit]
+Description=Meridian model tunnel (replace example addresses and user before installation)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/ssh -NT -p 2222 -o ExitOnForwardFailure=yes -o BatchMode=yes -o PreferredAuthentications=publickey -o PasswordAuthentication=no -o KbdInteractiveAuthentication=no -o IdentitiesOnly=yes -o IdentityAgent=none -o ConnectTimeout=10 -o ServerAliveInterval=15 -o ServerAliveCountMax=3 -o HostKeyAlias=meridian-model-native -o StrictHostKeyChecking=yes -o UserKnownHostsFile=%h/.ssh/known_hosts_meridian_model -i %h/.ssh/meridian_tunnel_ed25519 -L 127.0.0.1:11436:127.0.0.1:11434 meridianuser@192.0.2.20
+UMask=0077
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

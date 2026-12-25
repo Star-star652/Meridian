@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Meridian</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/meridian-icon.png?v=9cd853cc77c4">
+  <link rel="stylesheet" href="/static/styles.css?v=2540a3e1cde2">
+  <script src="/static/browser-audio.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><h1><img class="brand-icon" src="/static/meridian-icon.png?v=9cd853cc77c4" width="32" height="32" alt="" aria-hidden="true">Meridian</h1><span id="context-label"></span><span class="badge badge-neutral" id="engine-status">连接中</span></div>
+      <div class="top-actions">
+        <span class="connection" id="connection-status" role="status"><span></span>连接中</span>
+        <details class="settings-menu">
+          <summary class="menu-trigger" aria-label="更多设置">更多 <span aria-hidden="true">···</span></summary>
+          <div class="settings-content">
+            <div class="settings-actions">
+              <button class="button button-quiet" id="sound-button" type="button">启用声音</button>
+              <button class="button button-quiet" id="token-button" type="button">访问设置</button>
+              <button class="button button-quiet" id="sync-button" type="button">同步日历</button>
+              <button class="button button-quiet" id="demo-reminder-button" type="button" hidden>测试提醒</button>
+            </div>
+            <p class="microcopy" id="sound-hint">声音未启用</p>
+            <div class="settings-status"><span class="badge badge-neutral" id="calendar-status">日历状态未知</span><p id="integration-note"></p></div>
+            <p class="microcopy" id="audio-input-note"></p>
+            <dl class="status-counts">
+              <div><dt>进行中</dt><dd id="count-active">—</dd></div>
+              <div><dt>待明确</dt><dd id="count-pending">—</dd></div>
+              <div><dt>待同步</dt><dd id="count-sync">—</dd></div>
+              <div><dt>未读提醒</dt><dd id="count-notifications">—</dd></div>
+            </dl>
+            <p class="microcopy" id="updated-at"></p>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <main>
+      <div class="page-alert" id="page-alert" role="alert" hidden></div>
+      <section class="composer" aria-label="添加事项或指令">
+        <form id="transcript-form" class="text-entry">
+          <textarea id="transcript-text" rows="2" maxlength="6000" placeholder="记下一件事…" required aria-label="事项或指令"></textarea>
+          <div class="composer-actions">
+            <div class="input-options">
+              <fieldset class="mode-picker"><legend class="sr-only">输入模式</legend><label><input type="radio" name="mode" value="passive" checked><span>对话</span></label><label><input type="radio" name="mode" value="ptt"><span>指令</span></label></fieldset>
+              <details class="examples-menu">
+                <summary>例句</summary>
+                <div class="examples" aria-label="填入示例"><button type="button" data-example="schedule">安排讨论</button><button type="button" data-example="reschedule">改期</button><button type="button" data-example="chatter">闲聊</button><button type="button" data-example="reminder">设置提醒</button><button type="button" data-example="task">截止任务</button></div>
+              </details>
+            </div>
+            <button class="button button-primary" id="submit-transcript" type="submit">发送 <span aria-hidden="true">↗</span></button>
+          </div>
+        </form>
+        <div class="voice-controls">
+          <button id="ptt-button" class="ptt-button" type="button" disabled aria-label="按住说话">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"></rect><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"></path></svg><span id="ptt-label">按住说话</span>
+          </button>
+          <label class="ambient-control"><span>持续聆听</span><span class="switch"><input type="checkbox" id="ambient-toggle" aria-label="持续聆听"><span></span></span></label>
+          <span class="audio-label"><span class="status-dot" id="audio-dot"></span><span id="audio-status">语音未连接</span></span>
+        </div>
+        <p class="audio-transfer" id="audio-transfer" role="status" aria-live="polite" hidden></p>
+        <p class="inline-error" id="audio-error" role="alert" hidden></p>
+      </section>
+
+      <section class="notification-section" id="notifications-section" aria-label="提醒" hidden>
+        <h2>提醒</h2>
+        <div id="notifications-list" class="notifications-list"></div>
+      </section>
+
+      <section class="agenda" aria-label="事项">
+        <div class="items-toolbar">
+          <div class="filter-tabs" role="group" aria-label="筛选事项"><button type="button" data-filter="active" class="selected" aria-pressed="true">待办</button><button type="button" data-filter="pending" aria-pressed="false">待明确</button><button type="button" data-filter="all" aria-pressed="false">全部</button></div>
+          <button class="button button-quiet" id="new-item-button" type="button">＋ 新增</button>
+        </div>
+        <div id="items-list" class="items-list"><div class="empty-state generous"><p>暂无事项</p></div></div>
+      </section>
+
+      <details class="records">
+        <summary>记录 <span aria-hidden="true">⌄</span></summary>
+        <div class="records-content">
+          <section class="transcript-section" aria-label="对话记录">
+            <div class="subheading"><h2>对话</h2><span class="count-pill" id="transcript-count">0</span></div>
+            <div id="transcript-list" class="transcript-list"><div class="empty-state"><p>暂无记录</p></div></div>
+          </section>
+          <section class="history-section" aria-label="变更记录">
+            <div class="subheading"><h2>变更</h2><span class="subtle" id="history-count">0 条</span></div>
+            <div id="history-list" class="history-list"><div class="empty-state"><p>暂无变更</p></div></div>
+          </section>
+        </div>
+      </details>
+    </main>
+  </div>
+
+  <dialog id="item-dialog" class="dialog">
+    <form id="item-form">
+      <div class="dialog-header"><div><h2 id="item-dialog-title">新增事项</h2></div><button type="button" class="icon-button" id="close-item-dialog" aria-label="关闭">×</button></div>
+      <p class="microcopy" id="item-timezone-note"></p>
+      <div class="form-grid"><label class="field">类型<select id="item-kind"><option value="event">活动</option><option value="task">任务</option></select></label><label class="field">状态<select id="item-status"><option value="active">已明确</option><option value="needs_clarification">待明确</option></select></label></div>
+      <label class="field">事项名称<input id="item-title" maxlength="180" required autocomplete="off" placeholder="要记住什么？"></label>
+      <div id="event-time-fields" class="form-grid"><label class="field">开始时间<input type="datetime-local" step="1" id="item-start"></label><label class="field">结束时间<input type="datetime-local" step="1" id="item-end"></label></div>
+      <label class="field" id="task-time-field" hidden>截止时间<input type="datetime-local" step="1" id="item-due"></label>
+      <label class="field">提醒时间 <span class="field-optional">可选</span><input type="datetime-local" step="1" id="item-remind"></label>
+      
+      <p class="inline-error" id="item-form-error" role="alert" hidden></p>
+      <div class="dialog-actions"><button type="button" class="button button-quiet" id="cancel-item-dialog">返回</button><button type="submit" class="button button-primary" id="save-item-button">保存事项</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="token-dialog" class="dialog token-dialog">
+    <form id="token-form"><div class="dialog-header"><h2>访问设置</h2><button type="button" class="icon-button" id="close-token-dialog" aria-label="关闭">×</button></div><p class="dialog-description" id="token-description">访问口令仅保存在当前标签页。</p><label class="field">访问令牌<input type="password" id="access-token" autocomplete="off" spellcheck="false" placeholder="未启用保护时可留空"></label><p class="inline-error" id="token-error" hidden></p><div class="dialog-actions"><button type="button" class="button button-quiet" id="clear-token-button">清除令牌</button><button type="submit" class="button button-primary">连接</button></div></form>
+  </dialog>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>

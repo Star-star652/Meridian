@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>org.example.meridian.CalendarMac</string>
+    <key>CFBundleDisplayName</key><string>Meridian</string>
+    <key>CFBundleName</key><string>Meridian</string>
+    <key>CFBundleExecutable</key><string>CalendarMac</string>
+    <key>CFBundleIconFile</key><string>CalendarIcon</string>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleVersion</key><string>2</string>
+    <key>CFBundleShortVersionString</key><string>0.1</string>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+    <key>NSMicrophoneUsageDescription</key><string>Meridian 在你开启录音后采集语音，交给日程服务转写并整理成事项。</string>
+    <key>NSCalendarsUsageDescription</key><string>在「Meridian」专用日历中创建、更新和移除从日程服务同步的活动。</string>
+    <key>NSCalendarsFullAccessUsageDescription</key><string>在「Meridian」专用日历中创建活动，并在你改期或取消时找到对应活动进行更新。</string>
+    <key>NSAppTransportSecurity</key>
+    <dict><key>NSAllowsLocalNetworking</key><true/></dict>
+    <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>

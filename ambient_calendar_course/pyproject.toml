@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ambient-calendar-course"
+version = "0.1.0"
+description = "Meridian: a local-first desktop calendar course prototype with OpenClaw and USB audio"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.30,<1",
+  "pydantic>=2.10,<3",
+  "httpx>=0.27,<1",
+  "python-dotenv>=1,<2",
+  "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+audio = ["sounddevice>=0.5,<1"]
+google = ["google-auth-oauthlib>=1.2,<2"]
+
+[project.scripts]
+ambient-calendar = "ambient_calendar.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["ambient_calendar*"]
+
+[tool.setuptools.package-data]
+ambient_calendar = ["static/*", "static/web-node/*", "static/web-node/vendor/*", "static/web-node/vendor/mediapipe-1.5.0/*"]

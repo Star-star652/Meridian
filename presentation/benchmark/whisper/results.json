@@ -1,0 +1,213 @@
+{
+  "timestamp": "2026-12-22T16:03:26+08:00",
+  "device": "Jetson Orin NX",
+  "model": "Whisper small multilingual",
+  "engine": "whisper.cpp v1.8.2",
+  "threads": 2,
+  "warmups_per_backend": 1,
+  "warmup": "next",
+  "repeats": 3,
+  "fixtures": [
+    {
+      "clip": "next",
+      "language": "en",
+      "duration": 1.90625,
+      "wav_sha256": "e35d932788b4ee38cb3674d3c0d3b22527c85a0c4000da26a7300858ed9ed4ea"
+    },
+    {
+      "clip": "proposal",
+      "language": "en",
+      "duration": 3.4464375,
+      "wav_sha256": "ad6f4aeb27127784d7ccdd4c69eb939fbfab3871200db00cf6e2e438eb85bb09"
+    },
+    {
+      "clip": "edit",
+      "language": "en",
+      "duration": 4.358,
+      "wav_sha256": "741d16b4c2715d321f1ec1322ba4f9de7cb88875f6671d455fb8de2dd53de29e"
+    },
+    {
+      "clip": "create",
+      "language": "en",
+      "duration": 4.0773125,
+      "wav_sha256": "b0000f5379cb497cf2332710a2fa64465577c812e9881de0a10229bc7837ed98"
+    },
+    {
+      "clip": "chinese",
+      "language": "zh",
+      "duration": 2.1749375,
+      "wav_sha256": "f58d260c7f7da2cc3b6bc0e7bf6bba7d6aba3f65e12307d9dbd8a76470c2b269"
+    }
+  ],
+  "cpu": {
+    "backend": "cpu",
+    "verified": [
+      "whisper_init_with_params_no_state: use gpu    = 0"
+    ],
+    "measurements": [
+      {
+        "clip": "next",
+        "seconds": 12.877,
+        "text_sha256": "e3f9cec12eaf5ae8de7c20a449671d61408c9fab96fe93227d5be91f6b1fc230"
+      },
+      {
+        "clip": "proposal",
+        "seconds": 12.9778,
+        "text_sha256": "9f9775406a6fbb71cb4b68f624984aeb65438f4a13671974f94d2ce740a4c838"
+      },
+      {
+        "clip": "edit",
+        "seconds": 13.1322,
+        "text_sha256": "e53d437c96fcfdb77a972fc43b81a4254400cebd492d18ccbd4e2f7679ad06d7"
+      },
+      {
+        "clip": "create",
+        "seconds": 13.1156,
+        "text_sha256": "5ce2dfc581f990b6e8dd993bf9b022b9a2bb80cb32debfcb3cffb4529b99026e"
+      },
+      {
+        "clip": "chinese",
+        "seconds": 12.8274,
+        "text_sha256": "b1de0232f6551d5c8072fb63bef95b4804e25f9d00f1974505c445c6656a01e2"
+      },
+      {
+        "clip": "next",
+        "seconds": 12.854,
+        "text_sha256": "e3f9cec12eaf5ae8de7c20a449671d61408c9fab96fe93227d5be91f6b1fc230"
+      },
+      {
+        "clip": "proposal",
+        "seconds": 12.9999,
+        "text_sha256": "9f9775406a6fbb71cb4b68f624984aeb65438f4a13671974f94d2ce740a4c838"
+      },
+      {
+        "clip": "edit",
+        "seconds": 13.1261,
+        "text_sha256": "e53d437c96fcfdb77a972fc43b81a4254400cebd492d18ccbd4e2f7679ad06d7"
+      },
+      {
+        "clip": "create",
+        "seconds": 13.1007,
+        "text_sha256": "5ce2dfc581f990b6e8dd993bf9b022b9a2bb80cb32debfcb3cffb4529b99026e"
+      },
+      {
+        "clip": "chinese",
+        "seconds": 12.8271,
+        "text_sha256": "b1de0232f6551d5c8072fb63bef95b4804e25f9d00f1974505c445c6656a01e2"
+      },
+      {
+        "clip": "next",
+        "seconds": 12.9023,
+        "text_sha256": "e3f9cec12eaf5ae8de7c20a449671d61408c9fab96fe93227d5be91f6b1fc230"
+      },
+      {
+        "clip": "proposal",
+        "seconds": 12.9806,
+        "text_sha256": "9f9775406a6fbb71cb4b68f624984aeb65438f4a13671974f94d2ce740a4c838"
+      },
+      {
+        "clip": "edit",
+        "seconds": 13.1345,
+        "text_sha256": "e53d437c96fcfdb77a972fc43b81a4254400cebd492d18ccbd4e2f7679ad06d7"
+      },
+      {
+        "clip": "create",
+        "seconds": 13.1004,
+        "text_sha256": "5ce2dfc581f990b6e8dd993bf9b022b9a2bb80cb32debfcb3cffb4529b99026e"
+      },
+      {
+        "clip": "chinese",
+        "seconds": 12.8138,
+        "text_sha256": "b1de0232f6551d5c8072fb63bef95b4804e25f9d00f1974505c445c6656a01e2"
+      }
+    ],
+    "median_seconds": 12.9806
+  },
+  "gpu": {
+    "backend": "gpu",
+    "verified": [
+      "whisper_init_with_params_no_state: use gpu    = 1",
+      "whisper_backend_init_gpu: using CUDA0 backend"
+    ],
+    "measurements": [
+      {
+        "clip": "next",
+        "seconds": 0.3444,
+        "text_sha256": "e3f9cec12eaf5ae8de7c20a449671d61408c9fab96fe93227d5be91f6b1fc230"
+      },
+      {
+        "clip": "proposal",
+        "seconds": 0.4346,
+        "text_sha256": "9f9775406a6fbb71cb4b68f624984aeb65438f4a13671974f94d2ce740a4c838"
+      },
+      {
+        "clip": "edit",
+        "seconds": 0.4555,
+        "text_sha256": "e53d437c96fcfdb77a972fc43b81a4254400cebd492d18ccbd4e2f7679ad06d7"
+      },
+      {
+        "clip": "create",
+        "seconds": 0.415,
+        "text_sha256": "5ce2dfc581f990b6e8dd993bf9b022b9a2bb80cb32debfcb3cffb4529b99026e"
+      },
+      {
+        "clip": "chinese",
+        "seconds": 0.2724,
+        "text_sha256": "b1de0232f6551d5c8072fb63bef95b4804e25f9d00f1974505c445c6656a01e2"
+      },
+      {
+        "clip": "next",
+        "seconds": 0.3085,
+        "text_sha256": "e3f9cec12eaf5ae8de7c20a449671d61408c9fab96fe93227d5be91f6b1fc230"
+      },
+      {
+        "clip": "proposal",
+        "seconds": 0.365,
+        "text_sha256": "9f9775406a6fbb71cb4b68f624984aeb65438f4a13671974f94d2ce740a4c838"
+      },
+      {
+        "clip": "edit",
+        "seconds": 0.4397,
+        "text_sha256": "e53d437c96fcfdb77a972fc43b81a4254400cebd492d18ccbd4e2f7679ad06d7"
+      },
+      {
+        "clip": "create",
+        "seconds": 0.4189,
+        "text_sha256": "5ce2dfc581f990b6e8dd993bf9b022b9a2bb80cb32debfcb3cffb4529b99026e"
+      },
+      {
+        "clip": "chinese",
+        "seconds": 0.273,
+        "text_sha256": "b1de0232f6551d5c8072fb63bef95b4804e25f9d00f1974505c445c6656a01e2"
+      },
+      {
+        "clip": "next",
+        "seconds": 0.3123,
+        "text_sha256": "e3f9cec12eaf5ae8de7c20a449671d61408c9fab96fe93227d5be91f6b1fc230"
+      },
+      {
+        "clip": "proposal",
+        "seconds": 0.3586,
+        "text_sha256": "9f9775406a6fbb71cb4b68f624984aeb65438f4a13671974f94d2ce740a4c838"
+      },
+      {
+        "clip": "edit",
+        "seconds": 0.4437,
+        "text_sha256": "e53d437c96fcfdb77a972fc43b81a4254400cebd492d18ccbd4e2f7679ad06d7"
+      },
+      {
+        "clip": "create",
+        "seconds": 0.4103,
+        "text_sha256": "5ce2dfc581f990b6e8dd993bf9b022b9a2bb80cb32debfcb3cffb4529b99026e"
+      },
+      {
+        "clip": "chinese",
+        "seconds": 0.2767,
+        "text_sha256": "b1de0232f6551d5c8072fb63bef95b4804e25f9d00f1974505c445c6656a01e2"
+      }
+    ],
+    "median_seconds": 0.365
+  },
+  "ratio_of_medians": 35.56328767123288,
+  "same_transcripts": true
+}

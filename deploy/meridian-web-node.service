@@ -1,0 +1,18 @@
+[Unit]
+Description=Meridian Web Node
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/meridian-web-node/ambient_calendar_course
+# Reuse the existing Meridian Conda environment. No pip/npm install.
+ExecStart=%h/meridian/.conda-env/bin/python -m ambient_calendar.web_node_main
+Environment=PYTHONUNBUFFERED=1
+# Trust forwarded HTTPS only from the local Tailscale reverse proxy.
+Environment=FORWARDED_ALLOW_IPS=127.0.0.1,::1
+Restart=on-failure
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob:">
+  <meta name="color-scheme" content="light"><meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Meridian">
+  <title>Meridian Web Node</title>
+  <link rel="manifest" href="/static/web-node/manifest.webmanifest"><meta name="theme-color" content="#f4f3ee">
+  <script src="/static/web-node/pwa.js" defer></script>
+  <link rel="icon" href="/static/web-node/brand.png"><link rel="apple-touch-icon" href="/static/web-node/brand.png">
+  <link rel="stylesheet" href="/static/web-node/style.css?v=22">
+  <script src="/static/web-node/core.js?v=32" defer></script><script src="/static/web-node/vendor/pico.js" defer></script>
+  <script src="/static/web-node/vision.js?v=36" defer></script><script src="/static/web-node/character.js" defer></script>
+  <script src="/static/browser-audio.js?v=25" defer></script><script src="/static/web-node/companion.js?v=37" defer></script><script src="/static/web-node/share-finder.js?v=22" defer></script><script src="/static/web-node/app.js?v=36" defer></script>
+</head>
+<body>
+  <main class="screen" id="screen" data-phase="prepare">
+    <header class="topbar"><span class="brand"><img src="/static/web-node/brand.png" width="28" height="28" alt=""><span>Meridian</span></span>
+      <div class="display-actions">
+        <div class="mic-mode" id="micMode" role="group" aria-label="语音输入方式" hidden>
+          <button id="autoMic" type="button" aria-pressed="true">常开</button>
+          <button id="manualMic" type="button" aria-pressed="false">手动</button>
+        </div>
+        <button class="display-toggle" type="button" id="toggleDisplay" title="全屏" aria-label="全屏" aria-pressed="false" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path class="expand" d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/>
+            <path class="shrink" d="M9 4v5H4m11-5v5h5M4 15h5v5m6 0v-5h5"/>
+          </svg>
+        </button>
+        <button class="node-toggle" id="openSettings"><i id="connectionDot" aria-hidden="true"></i>节点</button>
+      </div></header>
+    <p class="display-hint" id="displayHint" role="status" hidden></p>
+    <div class="workspace">
+      <div class="presence" aria-hidden="true">
+        <svg class="companion" id="companion" viewBox="0 0 240 260">
+          <defs><clipPath id="nodeShapeClip"><path data-part="clip"/></clipPath></defs>
+          <ellipse class="ground" data-part="ground" cx="120" cy="227" rx="49" ry="3"/>
+          <g class="breathe"><g data-part="character">
+            <rect class="plate" data-part="plate" x="40" y="40" width="160" height="160" rx="28" opacity="0"/>
+            <g class="body" data-part="feet"><rect data-part="leftFoot" x="84" y="176" width="22" height="26"/><rect data-part="rightFoot" x="134" y="176" width="22" height="26"/></g>
+            <path class="body" data-part="body"/>
+            <g clip-path="url(#nodeShapeClip)"><path class="meridian" data-part="meridian"/><g data-part="eyes"><g class="blink"><rect class="eye" x="91" y="102" width="10" height="19" rx="2"/><rect class="eye" x="137" y="102" width="10" height="19" rx="2"/></g></g></g>
+            <path class="sun" data-part="sun"/>
+          </g></g>
+        </svg>
+      </div>
+      <section class="content" aria-live="polite" aria-atomic="false">
+        <div id="dateLine" class="date-line" hidden></div>
+        <div id="eventTime" class="event-time" hidden></div>
+        <h1 id="headline">从这里，开始。</h1><p id="support" class="support"></p>
+        <div id="level" class="level" aria-label="麦克风输入电平" hidden><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div id="recordClock" class="record-clock" role="timer" hidden></div>
+        <div id="progress" class="progress" hidden><span id="stage"></span><span id="elapsed"></span></div>
+        <p id="transcript" class="transcript" hidden></p><div id="nextEvent" class="next-event" hidden></div>
+        <div id="actions" class="actions"></div>
+      </section>
+    </div>
+    <footer class="session-bar"><span id="captureStatus"></span><button id="shareFinder" type="button" hidden>Mac 取景</button><button id="endSession" hidden>停止会话</button></footer>
+  </main>
+  <video id="camera" autoplay muted playsinline aria-hidden="true"></video>
+  <dialog id="settings" aria-label="网页节点设置">
+    <form id="settingsForm"><div class="panel-head"><h2>Meridian Web Node</h2><button type="button" class="close" id="closeSettings" aria-label="关闭设置">×</button></div>
+      <label for="deviceName">这台设备</label><input id="deviceName" maxlength="64" required autocomplete="off">
+      <label for="token">节点访问口令</label><input id="token" type="password" autocomplete="off" placeholder="APP_TOKEN，仅保存在当前会话">
+      <p id="connectionStatus" class="detail" role="status">尚未连接</p>
+      <div class="choices"><label id="baseFollowOption" hidden><input id="baseFollow" type="checkbox" autocomplete="off" disabled>底座跟随</label></div>
+      <div id="processorSettings" hidden>
+      <label for="speechNode">语音识别</label><select id="speechNode"><option value="local">当前 Meridian Node</option></select>
+      <label for="calendarNode">日程数据</label><select id="calendarNode"><option value="local">当前 Meridian Node</option></select>
+      <label for="assistantNode">语义理解</label><select id="assistantNode"><option value="local">当前 Meridian Node</option></select>
+      <p id="assistantStatus" class="detail">OpenClaw 暂未启用</p>
+      </div>
+      <label for="wakePhrase">启动语句</label><input id="wakePhrase" maxlength="60" required value="你好 / 您好">
+      <div class="choices"><label><input id="useCamera" type="checkbox" checked>观察人脸</label><label><input id="useMicrophone" type="checkbox" checked>使用麦克风</label></div>
+      <div id="cameraInputRow" hidden><label for="cameraInput">摄像头</label><select id="cameraInput"></select>
+        <button class="secondary" type="button" id="checkCamera" hidden>使用 Mac 内建摄像头</button>
+        <p class="detail" id="cameraResult" role="status" hidden></p>
+      </div>
+      <div id="micInputRow" hidden><label for="micInput">麦克风</label><select id="micInput"></select></div>
+      <div id="outputSettings" hidden>
+      <label for="voiceOutput">播报方式</label><select id="voiceOutput"><option value="screen">屏幕</option><option value="device">屏幕 + 本机中文语音</option><option value="orin" id="speakerOption" disabled hidden>屏幕 + Orin 扬声器</option><option value="simulation" id="simulationOption" disabled>屏幕 + 模拟扬声器与机械臂</option></select>
+      </div>
+      <p class="detail">本机识别人脸，点「Mac 取景」才共享画面。启动语句表示开始，不验证身份。后台或锁屏后会停止采集，返回时需重新开始。</p>
+      <details><summary>连接详情</summary><pre id="diagnostics"></pre><button type="button" class="secondary" id="copyDiagnostics">复制诊断</button></details>
+      <details id="simulationLog" hidden><summary>最近的模拟指令</summary><pre id="simulationDetails"></pre></details>
+      <button class="primary save" type="submit">保存并检查连接</button>
+    </form>
+  </dialog>
+  <dialog id="textDialog" aria-label="键入请求"><form id="textForm"><div class="panel-head"><h2 id="textHeading">想听哪一天？</h2><button type="button" class="close" id="closeText" aria-label="关闭">×</button></div><label for="queryText">你的话</label><textarea id="queryText" maxlength="8000" required placeholder="例如：明天有什么安排？"></textarea><button class="primary save" type="submit">发送</button></form></dialog>
+  <dialog id="dateDialog" aria-label="选择日期"><form id="dateForm"><div class="panel-head"><h2>选择日期</h2><button type="button" class="close" id="closeDate" aria-label="关闭">×</button></div><label for="selectedDate">日期</label><input id="selectedDate" type="date" required><button class="primary save" type="submit">查看日程</button></form></dialog>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "id": "/web-node/",
+  "name": "Meridian",
+  "short_name": "Meridian",
+  "lang": "zh-CN",
+  "start_url": "/web-node/",
+  "scope": "/web-node/",
+  "display": "standalone",
+  "background_color": "#f4f3ee",
+  "theme_color": "#f4f3ee",
+  "icons": [{"src": "/static/web-node/brand.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any"}]
+}

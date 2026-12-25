@@ -1,0 +1,41 @@
+{
+  "gateway": {
+    "mode": "local",
+    "bind": "loopback",
+    "port": 18989,
+    "auth": { "mode": "token", "token": "${OPENCLAW_GATEWAY_TOKEN}" }
+  },
+  "hooks": {
+    "enabled": true,
+    "token": "${OPENCLAW_HOOK_TOKEN}",
+    "path": "/hooks",
+    "allowedAgentIds": ["ambient-calendar"],
+    "allowRequestSessionKey": false
+  },
+  "plugins": {
+    "allow": ["ambient-calendar"],
+    "entries": {
+      "ambient-calendar": {
+        "enabled": true,
+        "config": { "backendUrl": "http://127.0.0.1:8000", "appTokenEnv": "APP_TOKEN", "timeoutMs": 15000 }
+      }
+    }
+  },
+  "agents": {
+    "defaults": { "systemAgent": { "agentId": "ambient-calendar" } },
+    "entries": {
+      "ambient-calendar": {
+        "workspace": "~/.openclaw-ambient-course/ambient-calendar-workspace",
+        "skills": [],
+        "tools": {
+          "allow": ["list_items", "create_item", "create_weekly_series", "update_item", "cancel_item", "set_reminder"],
+          "deny": ["group:runtime", "group:fs", "group:web", "group:messaging", "group:sessions", "group:automation", "gateway", "nodes", "browser"]
+        }
+      }
+    }
+  },
+  "tools": {
+    "profile": "full",
+    "allow": ["list_items", "create_item", "create_weekly_series", "update_item", "cancel_item", "set_reminder"]
+  }
+}

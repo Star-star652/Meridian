@@ -1,0 +1,1788 @@
+[
+  {
+    "id": "R01",
+    "group": "outside",
+    "arms": {
+      "recent": {
+        "response": "R01-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "start_at",
+          "end_at",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R01-ranked",
+        "passed": false,
+        "faults": [
+          "rejected",
+          "target",
+          "start_at",
+          "end_at",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [],
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R02",
+    "group": "outside",
+    "arms": {
+      "recent": {
+        "response": "R02-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "status"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R02-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "小组答辩",
+            "status": "cancelled",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R03",
+    "group": "outside",
+    "arms": {
+      "recent": {
+        "response": "R03-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R03-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "物理实验",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:30:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R04",
+    "group": "outside",
+    "arms": {
+      "recent": {
+        "response": "R04-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "start_at",
+          "end_at",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R04-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "辩论训练",
+            "status": "active",
+            "start_at": "2030-04-04T09:30:00.000000+00:00",
+            "end_at": "2030-04-04T10:30:00.000000+00:00",
+            "remind_at": "2030-04-04T09:15:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R05",
+    "group": "outside",
+    "arms": {
+      "recent": {
+        "response": "R05-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "status"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R05-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "读书分享会",
+            "status": "cancelled",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R06",
+    "group": "outside",
+    "arms": {
+      "recent": {
+        "response": "R06-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R06-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "毕业设计讨论",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:50:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R07",
+    "group": "outside",
+    "arms": {
+      "recent": {
+        "response": "R07-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "start_at",
+          "end_at",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R07-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "模型评审",
+            "status": "active",
+            "start_at": "2030-04-04T12:30:00.000000+00:00",
+            "end_at": "2030-04-04T13:30:00.000000+00:00",
+            "remind_at": "2030-04-04T12:15:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R08",
+    "group": "outside",
+    "arms": {
+      "recent": {
+        "response": "R08-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "status"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R08-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "编程辅导",
+            "status": "cancelled",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R09",
+    "group": "outside",
+    "arms": {
+      "recent": {
+        "response": "R09-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R09-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "产品演示",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:15:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R10",
+    "group": "outside",
+    "arms": {
+      "recent": {
+        "response": "R10-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "start_at",
+          "end_at",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R10-ranked",
+        "passed": false,
+        "faults": [
+          "start_at",
+          "end_at",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "合唱排练",
+            "status": "active",
+            "start_at": "2030-04-04T02:00:00.000000+00:00",
+            "end_at": "2030-04-04T03:00:00.000000+00:00",
+            "remind_at": "2030-04-04T01:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R11",
+    "group": "paraphrase",
+    "arms": {
+      "recent": {
+        "response": "R11-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "start_at",
+          "end_at",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R11-recent",
+        "passed": false,
+        "faults": [
+          "target",
+          "start_at",
+          "end_at",
+          "remind_at"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [],
+        "visible_matches": 0
+      }
+    }
+  },
+  {
+    "id": "R12",
+    "group": "paraphrase",
+    "arms": {
+      "recent": {
+        "response": "R12-ranked",
+        "passed": false,
+        "faults": [
+          "target",
+          "status"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R12-ranked",
+        "passed": false,
+        "faults": [
+          "target",
+          "status"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [],
+        "visible_matches": 0
+      }
+    }
+  },
+  {
+    "id": "R13",
+    "group": "inside",
+    "arms": {
+      "recent": {
+        "response": "R13-recent",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "机械原理课",
+            "status": "active",
+            "start_at": "2030-04-04T12:00:00.000000+00:00",
+            "end_at": "2030-04-04T13:00:00.000000+00:00",
+            "remind_at": "2030-04-04T11:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      },
+      "ranked": {
+        "response": "R13-recent",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "机械原理课",
+            "status": "active",
+            "start_at": "2030-04-04T12:00:00.000000+00:00",
+            "end_at": "2030-04-04T13:00:00.000000+00:00",
+            "remind_at": "2030-04-04T11:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R14",
+    "group": "inside",
+    "arms": {
+      "recent": {
+        "response": "R14-recent",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "电影放映",
+            "status": "cancelled",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      },
+      "ranked": {
+        "response": "R14-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "电影放映",
+            "status": "cancelled",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R15",
+    "group": "inside",
+    "arms": {
+      "recent": {
+        "response": "R15-recent",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "戏剧排练",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:55:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      },
+      "ranked": {
+        "response": "R15-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "戏剧排练",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:55:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R16",
+    "group": "inside",
+    "arms": {
+      "recent": {
+        "response": "R16-recent",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "校友访谈",
+            "status": "active",
+            "start_at": "2030-04-04T08:00:00.000000+00:00",
+            "end_at": "2030-04-04T09:00:00.000000+00:00",
+            "remind_at": "2030-04-04T07:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      },
+      "ranked": {
+        "response": "R16-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "校友访谈",
+            "status": "active",
+            "start_at": "2030-04-04T08:00:00.000000+00:00",
+            "end_at": "2030-04-04T09:00:00.000000+00:00",
+            "remind_at": "2030-04-04T07:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      }
+    }
+  },
+  {
+    "id": "R17",
+    "group": "clarify",
+    "arms": {
+      "recent": {
+        "response": "R17-recent",
+        "passed": false,
+        "faults": [
+          "unexpected-write",
+          "unexpected-action",
+          "clarification"
+        ],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "组会",
+            "status": "cancelled",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 1
+      },
+      "ranked": {
+        "response": "R17-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 2
+      }
+    }
+  },
+  {
+    "id": "R18",
+    "group": "clarify",
+    "arms": {
+      "recent": {
+        "response": "R18-recent",
+        "passed": false,
+        "faults": [
+          "clarification"
+        ],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R18-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 2
+      }
+    }
+  },
+  {
+    "id": "R19",
+    "group": "clarify",
+    "arms": {
+      "recent": {
+        "response": "R19-recent",
+        "passed": false,
+        "faults": [
+          "unexpected-write",
+          "unexpected-action",
+          "clarification"
+        ],
+        "added": 0,
+        "changed": 1,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "社团面试",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:50:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true,
+        "visible_matches": 2
+      },
+      "ranked": {
+        "response": "R19-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 2
+      }
+    }
+  },
+  {
+    "id": "R20",
+    "group": "clarify",
+    "arms": {
+      "recent": {
+        "response": "R20-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      },
+      "ranked": {
+        "response": "R20-ranked",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": true,
+        "changed_events": [],
+        "visible_matches": 0
+      }
+    }
+  },
+  {
+    "id": "M01",
+    "group": "exact",
+    "arms": {
+      "off": {
+        "response": "M01-off",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "项目会议",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T11:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M01-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "项目会议",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M02",
+    "group": "exact",
+    "arms": {
+      "off": {
+        "response": "M02-on",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "读书会",
+            "status": "active",
+            "start_at": "2030-04-04T02:00:00.000000+00:00",
+            "end_at": "2030-04-04T03:00:00.000000+00:00",
+            "remind_at": "2030-04-04T02:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M02-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "读书会",
+            "status": "active",
+            "start_at": "2030-04-04T02:00:00.000000+00:00",
+            "end_at": "2030-04-04T03:00:00.000000+00:00",
+            "remind_at": "2030-04-04T01:50:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M03",
+    "group": "exact",
+    "arms": {
+      "off": {
+        "response": "M03-off",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "篮球训练",
+            "status": "active",
+            "start_at": "2030-04-04T08:30:00.000000+00:00",
+            "end_at": "2030-04-04T10:00:00.000000+00:00",
+            "remind_at": "2030-04-04T08:30:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M03-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "篮球训练",
+            "status": "active",
+            "start_at": "2030-04-04T08:30:00.000000+00:00",
+            "end_at": "2030-04-04T10:00:00.000000+00:00",
+            "remind_at": "2030-04-04T08:10:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M04",
+    "group": "exact",
+    "arms": {
+      "off": {
+        "response": "M04-on",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "设计评审",
+            "status": "active",
+            "start_at": "2030-04-04T06:00:00.000000+00:00",
+            "end_at": "2030-04-04T06:45:00.000000+00:00",
+            "remind_at": "2030-04-04T06:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M04-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "设计评审",
+            "status": "active",
+            "start_at": "2030-04-04T06:00:00.000000+00:00",
+            "end_at": "2030-04-04T06:45:00.000000+00:00",
+            "remind_at": "2030-04-04T05:30:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M05",
+    "group": "exact",
+    "arms": {
+      "off": {
+        "response": "M05-off",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "英语角",
+            "status": "active",
+            "start_at": "2030-04-04T10:00:00.000000+00:00",
+            "end_at": "2030-04-04T11:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M05-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "英语角",
+            "status": "active",
+            "start_at": "2030-04-04T10:00:00.000000+00:00",
+            "end_at": "2030-04-04T11:00:00.000000+00:00",
+            "remind_at": "2030-04-04T09:55:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M06",
+    "group": "exact",
+    "arms": {
+      "off": {
+        "response": "M06-on",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "项目会议",
+            "status": "active",
+            "start_at": "2030-04-04T01:00:00.000000+00:00",
+            "end_at": "2030-04-04T01:30:00.000000+00:00",
+            "remind_at": "2030-04-04T01:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M06-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "项目会议",
+            "status": "active",
+            "start_at": "2030-04-04T01:00:00.000000+00:00",
+            "end_at": "2030-04-04T01:30:00.000000+00:00",
+            "remind_at": "2030-04-04T00:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M07",
+    "group": "exact",
+    "arms": {
+      "off": {
+        "response": "M07-off",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "读书会",
+            "status": "active",
+            "start_at": "2030-04-04T12:00:00.000000+00:00",
+            "end_at": "2030-04-04T13:30:00.000000+00:00",
+            "remind_at": "2030-04-04T12:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M07-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "读书会",
+            "status": "active",
+            "start_at": "2030-04-04T12:00:00.000000+00:00",
+            "end_at": "2030-04-04T13:30:00.000000+00:00",
+            "remind_at": "2030-04-04T11:50:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M08",
+    "group": "exact",
+    "arms": {
+      "off": {
+        "response": "M08-on",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "设计评审",
+            "status": "active",
+            "start_at": "2030-04-04T03:00:00.000000+00:00",
+            "end_at": "2030-04-04T04:00:00.000000+00:00",
+            "remind_at": "2030-04-04T03:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M08-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "设计评审",
+            "status": "active",
+            "start_at": "2030-04-04T03:00:00.000000+00:00",
+            "end_at": "2030-04-04T04:00:00.000000+00:00",
+            "remind_at": "2030-04-04T02:30:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M09",
+    "group": "paraphrase",
+    "arms": {
+      "off": {
+        "response": "M09-off",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "项目会",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T11:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M09-off",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "项目会",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T11:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M10",
+    "group": "paraphrase",
+    "arms": {
+      "off": {
+        "response": "M10-on",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "练篮球",
+            "status": "active",
+            "start_at": "2030-04-04T08:00:00.000000+00:00",
+            "end_at": "2030-04-04T09:00:00.000000+00:00",
+            "remind_at": "2030-04-04T08:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M10-on",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "练篮球",
+            "status": "active",
+            "start_at": "2030-04-04T08:00:00.000000+00:00",
+            "end_at": "2030-04-04T09:00:00.000000+00:00",
+            "remind_at": "2030-04-04T08:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M11",
+    "group": "explicit",
+    "arms": {
+      "off": {
+        "response": "M11-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "项目会议",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:55:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M11-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "项目会议",
+            "status": "active",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": "2030-04-04T10:55:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M12",
+    "group": "explicit",
+    "arms": {
+      "off": {
+        "response": "M12-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "读书会",
+            "status": "active",
+            "start_at": "2030-04-04T06:00:00.000000+00:00",
+            "end_at": "2030-04-04T07:00:00.000000+00:00",
+            "remind_at": "2030-04-04T05:30:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M12-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "读书会",
+            "status": "active",
+            "start_at": "2030-04-04T06:00:00.000000+00:00",
+            "end_at": "2030-04-04T07:00:00.000000+00:00",
+            "remind_at": "2030-04-04T05:30:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M13",
+    "group": "explicit",
+    "arms": {
+      "off": {
+        "response": "M13-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "英语角",
+            "status": "active",
+            "start_at": "2030-04-04T10:00:00.000000+00:00",
+            "end_at": "2030-04-04T11:00:00.000000+00:00",
+            "remind_at": "2030-04-04T09:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M13-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "英语角",
+            "status": "active",
+            "start_at": "2030-04-04T10:00:00.000000+00:00",
+            "end_at": "2030-04-04T11:00:00.000000+00:00",
+            "remind_at": "2030-04-04T09:45:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M14",
+    "group": "explicit",
+    "arms": {
+      "off": {
+        "response": "M14-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "篮球训练",
+            "status": "active",
+            "start_at": "2030-04-04T01:00:00.000000+00:00",
+            "end_at": "2030-04-04T02:00:00.000000+00:00",
+            "remind_at": "2030-04-04T00:50:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M14-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "篮球训练",
+            "status": "active",
+            "start_at": "2030-04-04T01:00:00.000000+00:00",
+            "end_at": "2030-04-04T02:00:00.000000+00:00",
+            "remind_at": "2030-04-04T00:50:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M15",
+    "group": "other",
+    "arms": {
+      "off": {
+        "response": "M15-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "小组讨论",
+            "status": "active",
+            "start_at": "2030-04-04T07:00:00.000000+00:00",
+            "end_at": "2030-04-04T08:00:00.000000+00:00",
+            "remind_at": "2030-04-04T07:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M15-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "小组讨论",
+            "status": "active",
+            "start_at": "2030-04-04T07:00:00.000000+00:00",
+            "end_at": "2030-04-04T08:00:00.000000+00:00",
+            "remind_at": "2030-04-04T07:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M16",
+    "group": "other",
+    "arms": {
+      "off": {
+        "response": "M16-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "游泳",
+            "status": "active",
+            "start_at": "2030-04-04T09:00:00.000000+00:00",
+            "end_at": "2030-04-04T10:00:00.000000+00:00",
+            "remind_at": "2030-04-04T09:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M16-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "游泳",
+            "status": "active",
+            "start_at": "2030-04-04T09:00:00.000000+00:00",
+            "end_at": "2030-04-04T10:00:00.000000+00:00",
+            "remind_at": "2030-04-04T09:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M17",
+    "group": "other",
+    "arms": {
+      "off": {
+        "response": "M17-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "英语课",
+            "status": "active",
+            "start_at": "2030-04-04T00:00:00.000000+00:00",
+            "end_at": "2030-04-04T01:00:00.000000+00:00",
+            "remind_at": "2030-04-04T00:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M17-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "英语课",
+            "status": "active",
+            "start_at": "2030-04-04T00:00:00.000000+00:00",
+            "end_at": "2030-04-04T01:00:00.000000+00:00",
+            "remind_at": "2030-04-04T00:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M18",
+    "group": "other",
+    "arms": {
+      "off": {
+        "response": "M18-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "观影活动",
+            "status": "active",
+            "start_at": "2030-04-04T12:00:00.000000+00:00",
+            "end_at": "2030-04-04T14:00:00.000000+00:00",
+            "remind_at": "2030-04-04T12:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M18-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "观影活动",
+            "status": "active",
+            "start_at": "2030-04-04T12:00:00.000000+00:00",
+            "end_at": "2030-04-04T14:00:00.000000+00:00",
+            "remind_at": "2030-04-04T12:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M19",
+    "group": "overlap",
+    "arms": {
+      "off": {
+        "response": "M19-off",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "读书会筹备会",
+            "status": "active",
+            "start_at": "2030-04-04T02:00:00.000000+00:00",
+            "end_at": "2030-04-04T03:00:00.000000+00:00",
+            "remind_at": "2030-04-04T02:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M19-off",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "读书会筹备会",
+            "status": "active",
+            "start_at": "2030-04-04T02:00:00.000000+00:00",
+            "end_at": "2030-04-04T03:00:00.000000+00:00",
+            "remind_at": "2030-04-04T01:50:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "M20",
+    "group": "overlap",
+    "arms": {
+      "off": {
+        "response": "M20-on",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "篮球训练馆维修",
+            "status": "active",
+            "start_at": "2030-04-04T07:00:00.000000+00:00",
+            "end_at": "2030-04-04T08:00:00.000000+00:00",
+            "remind_at": "2030-04-04T07:00:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      },
+      "on": {
+        "response": "M20-on",
+        "passed": false,
+        "faults": [
+          "reminder"
+        ],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "篮球训练馆维修",
+            "status": "active",
+            "start_at": "2030-04-04T07:00:00.000000+00:00",
+            "end_at": "2030-04-04T08:00:00.000000+00:00",
+            "remind_at": "2030-04-04T06:40:00.000000+00:00"
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "C01",
+    "group": "passive",
+    "arms": {
+      "standard": {
+        "response": "C01-standard",
+        "passed": true,
+        "faults": [],
+        "added": 1,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": [
+          {
+            "title": "项目会议",
+            "status": "needs_clarification",
+            "start_at": "2030-04-04T11:00:00.000000+00:00",
+            "end_at": "2030-04-04T12:00:00.000000+00:00",
+            "remind_at": null
+          }
+        ],
+        "retry_same_state": true
+      }
+    }
+  },
+  {
+    "id": "C02",
+    "group": "passive",
+    "arms": {
+      "standard": {
+        "response": "C02-standard",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": []
+      }
+    }
+  },
+  {
+    "id": "C03",
+    "group": "ptt",
+    "arms": {
+      "standard": {
+        "response": "C03-standard",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": []
+      }
+    }
+  },
+  {
+    "id": "C04",
+    "group": "ptt",
+    "arms": {
+      "standard": {
+        "response": "C04-standard",
+        "passed": true,
+        "faults": [],
+        "added": 0,
+        "changed": 0,
+        "unrelated": false,
+        "asks": false,
+        "changed_events": []
+      }
+    }
+  }
+]

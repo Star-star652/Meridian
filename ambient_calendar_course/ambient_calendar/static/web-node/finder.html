@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>Meridian · Mac 取景</title>
+  <script src="finder.js?v=28"></script>
+  <link rel="stylesheet" href="finder.css?v=23">
+  <link rel="icon" href="brand.png">
+</head>
+<body>
+  <main>
+    <header>
+      <span class="brand"><img src="brand.png" width="30" height="30" alt="">Meridian</span>
+      <strong id="receiver" role="status" data-state="unknown">底座状态未知</strong>
+      <button type="button" id="stop" hidden>停止取景</button>
+    </header>
+    <section class="monitor">
+      <div id="waiting" role="status">
+        <h1 id="title">正在连接…</h1>
+        <p id="message"></p>
+      </div>
+      <canvas id="picture" aria-label="手机相机镜像画面" hidden></canvas>
+    </section>
+    <footer id="status" hidden>
+      <strong id="position"></strong>
+      <span>跟随意图 <b id="direction"></b></span>
+    </footer>
+  </main>
+</body>
+</html>

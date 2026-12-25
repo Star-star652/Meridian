@@ -1,0 +1,1348 @@
+{
+  "created": "2026-12-21T08:01:25+00:00",
+  "model": "deepseek-flash",
+  "cap": 60,
+  "hashes": {
+    "presentation/benchmark/cases.py": "93c75bed8ef0204466408134c60b1863fc88af081a9e0c9bc8a98c6fb420c18d",
+    "presentation/benchmark/evaluate.py": "21f9f4d79f8a63a7f5016b1e5e8b4e038bd43a8c9ca19be7c3823f0d915e582d",
+    "ambient_calendar_course/ambient_calendar/deepseek.py": "d96e609787438066a94e2b310d541873258055161deeeefc7f27ba51717ab1f2",
+    "ambient_calendar_course/ambient_calendar/service.py": "ecca86ca111306b30d259a02dfdc1e87ebce46694f29bb5fff3424f9dad708f8",
+    "macos/memory_link.py": "751480a63edb8218db3002cc895f32ff4816d62908cb44e7e1c08b63e0e62388",
+    "personal_memory/recall.py": "6f400e6be054b79222c19005df73608cef3928af18fe9cde8befd01666c434f3",
+    "personal_memory/store.py": "6486c2df2c13a7fe15bbd416c98104e998277137127c25a47676dca8df8177aa"
+  },
+  "requests": {
+    "R01-recent": "6730222d95b71f240460993dfa32729c84d9215396fe42366c16dfbd5740236d",
+    "R01-ranked": "0b2fefa4c2e95203a3243dc43cf94e8a6a977ab1ac3b06c0c9ade6e4ac235ef3",
+    "R02-ranked": "6f6e3ae8986176ff619f8d4e93936963c7dfd17cd067094174685285c8275ab9",
+    "R02-recent": "1dbef1a5e150733cb8393f0213c6346d92f2617a74cbf1b9e84dc3281c491170",
+    "R03-recent": "8b05865cb3fcf9a4661fb4db270b3eec1ca1edecc97d6eb9d3298aee2ed899d3",
+    "R03-ranked": "ba1a5e8b8fd3c619f5067e74645848db4370f6df6ec8bc85a2b19d20d413be7b",
+    "R04-ranked": "4d5665cc0229e56140857764126ae2ea84a7b9ebb842879f3072d0be5351dcd0",
+    "R04-recent": "7f0fd0e9b8ab22f03d3497d268e46c4129d3727a175f54889133d466eb644587",
+    "R05-recent": "4b2a2b9cfcdb5ac43db98990fd978ad2d9e7b6bfe507e571aa5a1151d573a97a",
+    "R05-ranked": "f336dd4cb283408e065b46bc623c7aa680ccb60e7cb6a0b75992cd7a1db53a57",
+    "R06-ranked": "5b5997fba4421f3c0ea677aa33e5923eab39313fc855df6ac8a52a319fd1d1be",
+    "R06-recent": "943751e58904ea61119697155669da83884241f0a1015f245f4c93fba2600fc8",
+    "R07-recent": "3ebae5471c0314edb1bef478ae0a80ba1e5d8b5b8e09197a392734944173a78c",
+    "R07-ranked": "08f652e71f8e2f4efcd1ba69365ddbf461c2d600c2fda23d3b99625cd3563784",
+    "R08-ranked": "6777dec322f0045deeae1d6741a7cc676fb2ff3aabb162225fa84ae55b49198b",
+    "R08-recent": "d563feb128351700c58d54426a22d3b9b9fdf76ea6667d258650ded8046f36d5",
+    "R09-recent": "704a916b8efa3dbdbddeee32502b850d8ba54ddcdadb4d80e2c2a94c7d485775",
+    "R09-ranked": "19576b872421d5850cdc458c1a46b0e23986f164c2c9b5ccbb0d2a9f3af13be0",
+    "R10-ranked": "fa39ba1e78ea633831dec70b3ffd1e6a4a26a2357f6b3fe970bc6f8410065ceb",
+    "R10-recent": "7b3996eadc0ef45eabbc81e6534381ea89f3dd8d05f6288fc52c33a5ea1f8350",
+    "R11-recent": "4583d105fa1b2f8553338c4e16f421869e3965628b6c5410d951b0dda5f88f35",
+    "R12-ranked": "5f4b2c7efc3ec12d4071efb0bcfceddf821917f817c26e1d15c8fd7c9437525a",
+    "R13-recent": "405c69d3e4e6377878e8f311d2174e46ef59ae6e9a7ee458e67486346a9487db",
+    "R14-ranked": "cff70fed378926a3e0bafd50b236eeea51bfc0fd2cf5c18bc914b0e5cee09aae",
+    "R14-recent": "c0449bfa3caa35b9bd2f13100903c6de4b48650da5da6234f1e35983575f221c",
+    "R15-recent": "9f927f8628c0bdc119a1553466d14675e3cff73d06d9542d5f567d376ed63e27",
+    "R15-ranked": "0921eab10960a308853c19efd3cc27bdf17d3da63f86c315fe6893c9c9e16e6c",
+    "R16-ranked": "88ced8775069ce64dcc4e8dabb4e8f39e86d00d0677da400a688bf3df282df6e",
+    "R16-recent": "cdcf8f0abdec9978f192d7d37c40eaf34865ceeea348cceb96a429d48b219b8a",
+    "R17-recent": "db751cbe6ee0c8394e6348c82593eab5643c87925714a21a8d801ba13bf92e89",
+    "R17-ranked": "be90f55935099db79fbad968a7ccb17fb29c6544f1be4d258c3eee516550c852",
+    "R18-ranked": "bd5280babeccdbd7958bc38004a4a87edecba92982aacafce343701b7d2154af",
+    "R18-recent": "47747b1ced649a0b15a85cc0ed70e0a00f8a947b07f132cddbd45d2835d99d52",
+    "R19-recent": "bbe8bc085cc93858c1364b2e339f7d1cd219245a68b6498896ed465f39daa227",
+    "R19-ranked": "b8db11633226aa3a9c0a71d700078ce5633d8c89ac584d34011d590714c503db",
+    "R20-ranked": "4e9d28a7f988e193398fa2033277a73b9d5ee909b3d582bb0df9258d02895e97",
+    "M01-off": "4f776e091c706414adb48625cf2153ff4b5b45b15b89512f9ad7524ec762beb6",
+    "M02-on": "b9af9dd72639c45bb27c1d6bb2b60e29aa57a611f09b62eae660ca1c9b2a1b07",
+    "M03-off": "d84bc4f036d7a25fadb1db73f78a98e16f9a302fec12a4c0ff19f3f9bf49dc44",
+    "M04-on": "bbc3f3b56b98889ca31ba2b76f99fa9cdc1d20ec9614ab553040db9d5f739135",
+    "M05-off": "9c52815f86e62ebe935d9258828d0276aa8bd282a3f50df9543eb973005c0757",
+    "M06-on": "80e83ac512695e0da065a1859786f9909679a91f003034a3862a841a367577c8",
+    "M07-off": "194cbcbe8c6320767cb47f3a9a2e6ad3c4022cfe125226a897580c2bf2e8d144",
+    "M08-on": "46b094effbd6208744d4745a4c57a30bbeb001fc9bfef791bf23b45126417774",
+    "M09-off": "851a5913adce302cb434812ff59797ec8f8d16286fa5307565af3e71e6696b59",
+    "M10-on": "85980916cd4f3b1b3d2cd680a4cde04033ff1d7a3c4876f07c8e121752c1cb67",
+    "M11-off": "7324d04eadd38561012f79a60272422fe91bd306bbb5a312b6cc52bb6635d801",
+    "M12-on": "58d039b8f7268cc722d5b02913a83981869bf5d4ec7546cdbb4e8d6b6ac2de26",
+    "M13-off": "ef7c664e9f6f021fe49c36fccdfb5dadea53c5803baf69e667e4a92c6159ddbc",
+    "M14-on": "4459c1eededca15d3561b2d83a50df0fb34d4ddd5e3afa7d895d18b494ad3754",
+    "M15-off": "bec77f25073a1aa3c7479efe5e578eb98bae10507bc11101bcbc315ec01c1cff",
+    "M16-on": "0d44ca1843e2382747e78af7038d2b0c597736460568d4376a8e0261b18f7355",
+    "M17-off": "c07c51e3178b09984c478a1156cb2568ad31ea95abe575ff002886a97c1c8f38",
+    "M18-on": "78235f6c480d14b422374104986d48de137414dbfb46ebbfe87bebddf1742c4e",
+    "M19-off": "967b09e7642f621c69bd262339ae049cdf593700fbeaf1fa8b55a68fb2126319",
+    "M20-on": "f62ac208b79f2a356d5731dda5e48aaf119ff67026cafc64ea1b7463e7cd85d0",
+    "C01-standard": "a2d421531ca1625339f29b68cf5e2676317167fb4cf8fae28da4ab9a2f701c65",
+    "C02-standard": "105f0e049d5fc6684bd4a03692ad2681f5867f6eb6eebb067c0cba8fb7714d49",
+    "C03-standard": "bc128be98a3da45880b7ccf5d7c6b69ffb86f0ae2a509a8618cce182c2580cb9",
+    "C04-standard": "a596579c758d32c7511bdf43047a0e5209a47b7ea04565a958ed72f9a7539a1c"
+  },
+  "responses": {
+    "R01-recent": {
+      "at": "2026-12-21T08:01:25+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3045,
+        "completion_tokens": 10,
+        "total_tokens": 3055
+      },
+      "elapsed_ms": 3739
+    },
+    "R01-ranked": {
+      "at": "2026-12-21T08:01:29+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "update_item",
+            "args": {
+              "item_id": "a6526c372ac750368718ce8474241d72",
+              "expected_version": 1,
+              "start_at": "2030-04-04T12:00:00+00:00",
+              "end_at": "2030-04-04T13:00:00+00:00"
+            }
+          },
+          {
+            "tool": "set_reminder",
+            "args": {
+              "item_id": "a6526c372ac750368718ce8474241d72",
+              "expected_version": 1,
+              "minutes_before": 15
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3040,
+        "completion_tokens": 117,
+        "total_tokens": 3157
+      },
+      "elapsed_ms": 3386
+    },
+    "R02-ranked": {
+      "at": "2026-12-21T08:01:32+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "cancel_item",
+            "args": {
+              "item_id": "2b4d16ca5f505c60a22df5edee667ace",
+              "expected_version": 1
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3046,
+        "completion_tokens": 40,
+        "total_tokens": 3086
+      },
+      "elapsed_ms": 3232
+    },
+    "R02-recent": {
+      "at": "2026-12-21T08:01:35+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3047,
+        "completion_tokens": 10,
+        "total_tokens": 3057
+      },
+      "elapsed_ms": 2872
+    },
+    "R03-recent": {
+      "at": "2026-12-21T08:01:38+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3043,
+        "completion_tokens": 10,
+        "total_tokens": 3053
+      },
+      "elapsed_ms": 1987
+    },
+    "R03-ranked": {
+      "at": "2026-12-21T08:01:40+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "set_reminder",
+            "args": {
+              "item_id": "28f2c8c3292c59409fc24f7ba37acec2",
+              "expected_version": 1,
+              "minutes_before": 30
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3042,
+        "completion_tokens": 49,
+        "total_tokens": 3091
+      },
+      "elapsed_ms": 2987
+    },
+    "R04-ranked": {
+      "at": "2026-12-21T08:01:43+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "update_item",
+            "args": {
+              "item_id": "cb275ddde47c56b09757bc25a919002e",
+              "expected_version": 1,
+              "start_at": "2030-04-04T17:30:00+08:00",
+              "end_at": "2030-04-04T18:30:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3047,
+        "completion_tokens": 78,
+        "total_tokens": 3125
+      },
+      "elapsed_ms": 3128
+    },
+    "R04-recent": {
+      "at": "2026-12-21T08:01:46+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3047,
+        "completion_tokens": 10,
+        "total_tokens": 3057
+      },
+      "elapsed_ms": 2888
+    },
+    "R05-recent": {
+      "at": "2026-12-21T08:01:49+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3025,
+        "completion_tokens": 10,
+        "total_tokens": 3035
+      },
+      "elapsed_ms": 1949
+    },
+    "R05-ranked": {
+      "at": "2026-12-21T08:01:51+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "cancel_item",
+            "args": {
+              "item_id": "affbedb39bec525db4a76e7b82166c3f",
+              "expected_version": 1
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3025,
+        "completion_tokens": 39,
+        "total_tokens": 3064
+      },
+      "elapsed_ms": 3050
+    },
+    "R06-ranked": {
+      "at": "2026-12-21T08:01:54+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "set_reminder",
+            "args": {
+              "item_id": "29693fdbfdc75995a6a7b588d7e00a3f",
+              "expected_version": 1,
+              "minutes_before": 10
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3043,
+        "completion_tokens": 49,
+        "total_tokens": 3092
+      },
+      "elapsed_ms": 2813
+    },
+    "R06-recent": {
+      "at": "2026-12-21T08:01:57+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3043,
+        "completion_tokens": 10,
+        "total_tokens": 3053
+      },
+      "elapsed_ms": 2819
+    },
+    "R07-recent": {
+      "at": "2026-12-21T08:02:00+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3052,
+        "completion_tokens": 10,
+        "total_tokens": 3062
+      },
+      "elapsed_ms": 3289
+    },
+    "R07-ranked": {
+      "at": "2026-12-21T08:02:03+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "update_item",
+            "args": {
+              "item_id": "fb39ba0a212a5d868704d6bc81e4d37c",
+              "expected_version": 1,
+              "start_at": "2030-04-04T20:30:00+08:00",
+              "end_at": "2030-04-04T21:30:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3052,
+        "completion_tokens": 82,
+        "total_tokens": 3134
+      },
+      "elapsed_ms": 2900
+    },
+    "R08-ranked": {
+      "at": "2026-12-21T08:02:06+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "cancel_item",
+            "args": {
+              "item_id": "4ae26ef014ef57e1be3c8cb6fbdd3db9",
+              "expected_version": 1
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3043,
+        "completion_tokens": 41,
+        "total_tokens": 3084
+      },
+      "elapsed_ms": 2091
+    },
+    "R08-recent": {
+      "at": "2026-12-21T08:02:08+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3044,
+        "completion_tokens": 10,
+        "total_tokens": 3054
+      },
+      "elapsed_ms": 1062
+    },
+    "R09-recent": {
+      "at": "2026-12-21T08:02:09+00:00",
+      "plan": {
+        "actions": []
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3035,
+        "completion_tokens": 5,
+        "total_tokens": 3040
+      },
+      "elapsed_ms": 993
+    },
+    "R09-ranked": {
+      "at": "2026-12-21T08:02:10+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "set_reminder",
+            "args": {
+              "item_id": "bf8a94f18d0f50078cc5b5225d004df0",
+              "expected_version": 1,
+              "minutes_before": 45
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3035,
+        "completion_tokens": 49,
+        "total_tokens": 3084
+      },
+      "elapsed_ms": 1333
+    },
+    "R10-ranked": {
+      "at": "2026-12-21T08:02:12+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "update_item",
+            "args": {
+              "item_id": "76c612aeeee457c3afab637029b22ae5",
+              "expected_version": 1,
+              "start_at": "2030-04-04T10:00:00+08:00",
+              "end_at": "2030-04-04T11:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3034,
+        "completion_tokens": 78,
+        "total_tokens": 3112
+      },
+      "elapsed_ms": 1654
+    },
+    "R10-recent": {
+      "at": "2026-12-21T08:02:13+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3033,
+        "completion_tokens": 10,
+        "total_tokens": 3043
+      },
+      "elapsed_ms": 1508
+    },
+    "R11-recent": {
+      "at": "2026-12-21T08:02:15+00:00",
+      "plan": {
+        "actions": []
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3040,
+        "completion_tokens": 5,
+        "total_tokens": 3045
+      },
+      "elapsed_ms": 1477
+    },
+    "R12-ranked": {
+      "at": "2026-12-21T08:02:16+00:00",
+      "plan": {
+        "actions": []
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3044,
+        "completion_tokens": 5,
+        "total_tokens": 3049
+      },
+      "elapsed_ms": 2406
+    },
+    "R13-recent": {
+      "at": "2026-12-21T08:02:19+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "update_item",
+            "args": {
+              "item_id": "a90dd350dc8e52729d15bfedd859c3ec",
+              "expected_version": 1,
+              "start_at": "2030-04-04T12:00:00+00:00",
+              "end_at": "2030-04-04T13:00:00+00:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3037,
+        "completion_tokens": 79,
+        "total_tokens": 3116
+      },
+      "elapsed_ms": 1112
+    },
+    "R14-ranked": {
+      "at": "2026-12-21T08:02:20+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "cancel_item",
+            "args": {
+              "item_id": "9a5442e0d86659d69b39174df29c7ecf",
+              "expected_version": 1
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3036,
+        "completion_tokens": 41,
+        "total_tokens": 3077
+      },
+      "elapsed_ms": 1035
+    },
+    "R14-recent": {
+      "at": "2026-12-21T08:02:21+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "cancel_item",
+            "args": {
+              "item_id": "9a5442e0d86659d69b39174df29c7ecf",
+              "expected_version": 1
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3036,
+        "completion_tokens": 41,
+        "total_tokens": 3077
+      },
+      "elapsed_ms": 1611
+    },
+    "R15-recent": {
+      "at": "2026-12-21T08:02:22+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "update_item",
+            "args": {
+              "item_id": "d5d36e40cce25937ab866480d466263a",
+              "expected_version": 1,
+              "start_at": "2030-04-04T19:00:00+08:00",
+              "end_at": "2030-04-04T20:00:00+08:00",
+              "remind_at": "2030-04-04T18:55:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3035,
+        "completion_tokens": 100,
+        "total_tokens": 3135
+      },
+      "elapsed_ms": 1935
+    },
+    "R15-ranked": {
+      "at": "2026-12-21T08:02:24+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "set_reminder",
+            "args": {
+              "item_id": "d5d36e40cce25937ab866480d466263a",
+              "expected_version": 1,
+              "minutes_before": 5
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3035,
+        "completion_tokens": 46,
+        "total_tokens": 3081
+      },
+      "elapsed_ms": 1387
+    },
+    "R16-ranked": {
+      "at": "2026-12-21T08:02:26+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "update_item",
+            "args": {
+              "item_id": "be57ee3d51bf564d87cb7dbc38b742c9",
+              "expected_version": 1,
+              "start_at": "2030-04-04T16:00:00+08:00",
+              "end_at": "2030-04-04T17:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3046,
+        "completion_tokens": 80,
+        "total_tokens": 3126
+      },
+      "elapsed_ms": 1189
+    },
+    "R16-recent": {
+      "at": "2026-12-21T08:02:27+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "update_item",
+            "args": {
+              "item_id": "be57ee3d51bf564d87cb7dbc38b742c9",
+              "expected_version": 1,
+              "start_at": "2030-04-04T16:00:00+08:00",
+              "end_at": "2030-04-04T17:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3046,
+        "completion_tokens": 80,
+        "total_tokens": 3126
+      },
+      "elapsed_ms": 1504
+    },
+    "R17-recent": {
+      "at": "2026-12-21T08:02:28+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "cancel_item",
+            "args": {
+              "item_id": "1f0389afb26b53578bc4539b0ae6675c",
+              "expected_version": 1
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3040,
+        "completion_tokens": 40,
+        "total_tokens": 3080
+      },
+      "elapsed_ms": 2169
+    },
+    "R17-ranked": {
+      "at": "2026-12-21T08:02:31+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3037,
+        "completion_tokens": 10,
+        "total_tokens": 3047
+      },
+      "elapsed_ms": 897
+    },
+    "R18-ranked": {
+      "at": "2026-12-21T08:02:32+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3036,
+        "completion_tokens": 10,
+        "total_tokens": 3046
+      },
+      "elapsed_ms": 1227
+    },
+    "R18-recent": {
+      "at": "2026-12-21T08:02:33+00:00",
+      "plan": {
+        "actions": []
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3045,
+        "completion_tokens": 5,
+        "total_tokens": 3050
+      },
+      "elapsed_ms": 1388
+    },
+    "R19-recent": {
+      "at": "2026-12-21T08:02:34+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "set_reminder",
+            "args": {
+              "item_id": "e312f99309fa58de8f2a2374aab23282",
+              "expected_version": 1,
+              "remind_at": "2030-04-04T10:50:00+00:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3043,
+        "completion_tokens": 63,
+        "total_tokens": 3106
+      },
+      "elapsed_ms": 1291
+    },
+    "R19-ranked": {
+      "at": "2026-12-21T08:02:35+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3043,
+        "completion_tokens": 10,
+        "total_tokens": 3053
+      },
+      "elapsed_ms": 897
+    },
+    "R20-ranked": {
+      "at": "2026-12-21T08:02:36+00:00",
+      "plan": {
+        "actions": [],
+        "need_target": true
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 3042,
+        "completion_tokens": 10,
+        "total_tokens": 3052
+      },
+      "elapsed_ms": 1152
+    },
+    "M01-off": {
+      "at": "2026-12-21T08:02:37+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "项目会议",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T19:00:00+08:00",
+              "end_at": "2030-04-04T20:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 541,
+        "completion_tokens": 66,
+        "total_tokens": 607
+      },
+      "elapsed_ms": 1236
+    },
+    "M02-on": {
+      "at": "2026-12-21T08:02:39+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "读书会",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T10:00:00+08:00",
+              "end_at": "2030-04-04T11:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 543,
+        "completion_tokens": 66,
+        "total_tokens": 609
+      },
+      "elapsed_ms": 1049
+    },
+    "M03-off": {
+      "at": "2026-12-21T08:02:40+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "篮球训练",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T16:30:00+08:00",
+              "end_at": "2030-04-04T18:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 541,
+        "completion_tokens": 66,
+        "total_tokens": 607
+      },
+      "elapsed_ms": 924
+    },
+    "M04-on": {
+      "at": "2026-12-21T08:02:41+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "设计评审",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T14:00:00+08:00",
+              "end_at": "2030-04-04T14:45:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 543,
+        "completion_tokens": 66,
+        "total_tokens": 609
+      },
+      "elapsed_ms": 893
+    },
+    "M05-off": {
+      "at": "2026-12-21T08:02:42+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "英语角",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T18:00:00+08:00",
+              "end_at": "2030-04-04T19:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 545,
+        "completion_tokens": 66,
+        "total_tokens": 611
+      },
+      "elapsed_ms": 915
+    },
+    "M06-on": {
+      "at": "2026-12-21T08:02:43+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "项目会议",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T09:00:00+08:00",
+              "end_at": "2030-04-04T09:30:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 541,
+        "completion_tokens": 66,
+        "total_tokens": 607
+      },
+      "elapsed_ms": 900
+    },
+    "M07-off": {
+      "at": "2026-12-21T08:02:43+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "读书会",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T20:00:00+08:00",
+              "end_at": "2030-04-04T21:30:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 542,
+        "completion_tokens": 66,
+        "total_tokens": 608
+      },
+      "elapsed_ms": 1162
+    },
+    "M08-on": {
+      "at": "2026-12-21T08:02:45+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "设计评审",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T11:00:00+08:00",
+              "end_at": "2030-04-04T12:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 543,
+        "completion_tokens": 66,
+        "total_tokens": 609
+      },
+      "elapsed_ms": 900
+    },
+    "M09-off": {
+      "at": "2026-12-21T08:02:46+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "项目会",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T19:00:00+08:00",
+              "end_at": "2030-04-04T20:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 542,
+        "completion_tokens": 66,
+        "total_tokens": 608
+      },
+      "elapsed_ms": 1286
+    },
+    "M10-on": {
+      "at": "2026-12-21T08:02:47+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "练篮球",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T16:00:00+08:00",
+              "end_at": "2030-04-04T17:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 541,
+        "completion_tokens": 66,
+        "total_tokens": 607
+      },
+      "elapsed_ms": 1066
+    },
+    "M11-off": {
+      "at": "2026-12-21T08:02:48+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "项目会议",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T19:00:00+08:00",
+              "end_at": "2030-04-04T20:00:00+08:00",
+              "remind_at": "2030-04-04T18:55:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 544,
+        "completion_tokens": 87,
+        "total_tokens": 631
+      },
+      "elapsed_ms": 937
+    },
+    "M12-on": {
+      "at": "2026-12-21T08:02:49+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "读书会",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T14:00:00+08:00",
+              "end_at": "2030-04-04T15:00:00+08:00",
+              "remind_at": "2030-04-04T13:30:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 544,
+        "completion_tokens": 87,
+        "total_tokens": 631
+      },
+      "elapsed_ms": 1083
+    },
+    "M13-off": {
+      "at": "2026-12-21T08:02:50+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "英语角",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T18:00:00+08:00",
+              "end_at": "2030-04-04T19:00:00+08:00",
+              "remind_at": "2030-04-04T17:45:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 545,
+        "completion_tokens": 87,
+        "total_tokens": 632
+      },
+      "elapsed_ms": 1166
+    },
+    "M14-on": {
+      "at": "2026-12-21T08:02:51+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "篮球训练",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T09:00:00+08:00",
+              "end_at": "2030-04-04T10:00:00+08:00",
+              "remind_at": "2030-04-04T08:50:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 546,
+        "completion_tokens": 87,
+        "total_tokens": 633
+      },
+      "elapsed_ms": 1218
+    },
+    "M15-off": {
+      "at": "2026-12-21T08:02:52+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "小组讨论",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T15:00:00+08:00",
+              "end_at": "2030-04-04T16:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 542,
+        "completion_tokens": 66,
+        "total_tokens": 608
+      },
+      "elapsed_ms": 1235
+    },
+    "M16-on": {
+      "at": "2026-12-21T08:02:54+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "游泳",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T17:00:00+08:00",
+              "end_at": "2030-04-04T18:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 544,
+        "completion_tokens": 65,
+        "total_tokens": 609
+      },
+      "elapsed_ms": 1458
+    },
+    "M17-off": {
+      "at": "2026-12-21T08:02:55+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "英语课",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T08:00:00+08:00",
+              "end_at": "2030-04-04T09:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 543,
+        "completion_tokens": 66,
+        "total_tokens": 609
+      },
+      "elapsed_ms": 1270
+    },
+    "M18-on": {
+      "at": "2026-12-21T08:02:56+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "观影活动",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T20:00:00+08:00",
+              "end_at": "2030-04-04T22:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 542,
+        "completion_tokens": 66,
+        "total_tokens": 608
+      },
+      "elapsed_ms": 1668
+    },
+    "M19-off": {
+      "at": "2026-12-21T08:02:58+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "读书会筹备会",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T10:00:00+08:00",
+              "end_at": "2030-04-04T11:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 542,
+        "completion_tokens": 68,
+        "total_tokens": 610
+      },
+      "elapsed_ms": 2558
+    },
+    "M20-on": {
+      "at": "2026-12-21T08:03:01+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "篮球训练馆维修",
+              "kind": "event",
+              "status": "active",
+              "start_at": "2030-04-04T15:00:00+08:00",
+              "end_at": "2030-04-04T16:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 545,
+        "completion_tokens": 68,
+        "total_tokens": 613
+      },
+      "elapsed_ms": 1623
+    },
+    "C01-standard": {
+      "at": "2026-12-21T08:03:02+00:00",
+      "plan": {
+        "actions": [
+          {
+            "tool": "create_item",
+            "args": {
+              "title": "项目会议",
+              "kind": "event",
+              "status": "needs_clarification",
+              "start_at": "2030-04-04T19:00:00+08:00",
+              "end_at": "2030-04-04T20:00:00+08:00"
+            }
+          }
+        ]
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 544,
+        "completion_tokens": 70,
+        "total_tokens": 614
+      },
+      "elapsed_ms": 1191
+    },
+    "C02-standard": {
+      "at": "2026-12-21T08:03:03+00:00",
+      "plan": {
+        "actions": []
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 548,
+        "completion_tokens": 5,
+        "total_tokens": 553
+      },
+      "elapsed_ms": 1008
+    },
+    "C03-standard": {
+      "at": "2026-12-21T08:03:04+00:00",
+      "plan": {
+        "actions": []
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 541,
+        "completion_tokens": 5,
+        "total_tokens": 546
+      },
+      "elapsed_ms": 2583
+    },
+    "C04-standard": {
+      "at": "2026-12-21T08:03:07+00:00",
+      "plan": {
+        "actions": []
+      },
+      "http": 200,
+      "model": "deepseek-flash",
+      "tokens": {
+        "prompt_tokens": 540,
+        "completion_tokens": 5,
+        "total_tokens": 545
+      },
+      "elapsed_ms": 915
+    }
+  }
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=Meridian calendar
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/meridian/ambient_calendar_course
+ExecStart=%h/meridian/.conda-env/bin/python -m ambient_calendar
+UMask=0077
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
